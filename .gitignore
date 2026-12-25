@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large scientific datasets
+*.nc
+*.nc4
+*.grib
+*.grb
+
+# Generated outputs
+outputs/
+*.html
+
+# Temporary notebooks
+a.ipynb
+
+# API credentials
+.ecmwfapirc
+.cdsapirc

@@ -1,0 +1,28 @@
+# Core scientific computing
+numpy==2.5.4
+pandas==3.1.2
+scipy==1.18.1
+
+# Meteorological data processing
+xarray==2026.12.0
+MetPy==1.7.1
+Pint==0.26.2
+pint-xarray==0.6.1
+
+# Parallel and chunked processing
+dask==2026.11.0
+
+# NetCDF data handling
+netCDF4==1.7.5.1.post1
+h5netcdf==1.9.0
+
+# Visualization
+matplotlib==3.11.2
+Cartopy==0.26.0
+plotly==7.2.0
+
+# ERA5 data retrieval
+cdsapi==0.7.7
+
+# Jupyter
+ipykernel==7.4.0
