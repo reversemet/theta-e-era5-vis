@@ -27,7 +27,3 @@ a.ipynb
 # API credentials
 .ecmwfapirc
 .cdsapirc
-
-# Jupyter Notebooks
-notebook/
-*.ipynb
