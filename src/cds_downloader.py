@@ -10,7 +10,7 @@ try:
 except ImportError:
     from config import RAW_DATA_DIR
 
-
+## Paste your API request code from CDS below
 DATASET = "reanalysis-era5-pressure-levels"
 
 DEFAULT_DATES = ("2026-08-13", "2026-08-14")
@@ -38,7 +38,7 @@ VARIABLE_NAMES = {
     "u_component_of_wind": ("u_component_of_wind", "u"),
     "v_component_of_wind": ("v_component_of_wind", "v"),
 }
-
+## Paste your API request code from CDS above
 
 def _parse_dates(dates: Iterable[str]) -> list[datetime]:
     parsed = []
